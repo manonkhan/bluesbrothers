@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizzeria Restaurant Café Blues Brothers | Roccabruna (CN)</title>
+  <meta name="description" content="Pizzeria Restaurant Café Blues Brothers (Ristorante Pizzeria Bar Blues Brothers) at Strada Pietro Acchiardi 12, Roccabruna (CN). Rated 4.5 (535). Wood-baked pizza, burgers, pasta, grilled meat, classic bar & Cash on Delivery WhatsApp POS ordering." />
+  <meta property="og:title" content="Pizzeria Restaurant Café Blues Brothers | Roccabruna (CN)" />
+  <meta property="og:description" content="Wood-baked pizza, organic food, cozy classic bar & 1-click Cash on Delivery WhatsApp ordering in Roccabruna." />
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:image" content="assets/dining-rustic.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Pizzeria Restaurant Café Blues Brothers",
+    "servesCuisine": ["Italian", "Pizza", "Burgers", "Grill"],
+    "priceRange": "€10-€20",
+    "telephone": "+39 389 9965136",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Strada Pietro Acchiardi, 12",
+      "addressLocality": "Roccabruna",
+      "addressRegion": "CN",
+      "postalCode": "12020",
+      "addressCountry": "IT"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 44.4669837,
+      "longitude": 7.3318347
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.5",
+      "reviewCount": "535"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "11:00",
+        "closes": "14:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "18:00",
+        "closes": "21:00"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Wooden Interior Background (12% opacity) -->
+  <div class="wood-bg" aria-hidden="true">
+    <img src="assets/bar-wood.jpg" alt="" />
+  </div>
+
+  <!-- Organic Hand-Drawn Gray Line-Art Illustrations -->
+  <div class="line-art-bg" aria-hidden="true">
+    <svg class="art-svg art-top-right" viewBox="0 0 280 280" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+      <path d="M35 230 C85 180, 145 120, 235 45" />
+      <path d="M105 168 C78 150, 74 122, 98 108 C118 124, 118 150, 105 168 Z" />
+      <path d="M155 122 C185 135, 214 125, 226 100 C200 90, 172 98, 155 122 Z" />
+      <path d="M190 86 C172 60, 178 36, 202 26 C216 50, 210 74, 190 86 Z" />
+    </svg>
+
+    <svg class="art-svg art-mid-left" viewBox="0 0 240 240" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+      <path d="M65 185 C95 145, 130 105, 175 65" />
+      <ellipse cx="185" cy="55" rx="22" ry="13" transform="rotate(-42 185 55)" />
+      <path d="M55 85 C75 68, 115 76, 128 112 C110 132, 74 122, 55 85 Z" />
+    </svg>
+
+    <svg class="art-svg art-bottom-right" viewBox="0 0 260 260" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+      <circle cx="135" cy="110" r="56" />
+      <path d="M135 166 V232" />
+      <path d="M92 92 Q135 72 178 92" />
+      <path d="M40 205 Q78 165 102 180" />
+    </svg>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <svg class="bb-logo" viewBox="0 0 120 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="BB Blues Brothers Logo">
+          <line x1="60" y1="3" x2="60" y2="69" stroke="currentColor" stroke-width="1.4" />
+          <text x="35" y="54" text-anchor="middle" fill="currentColor" font-family="'Cormorant Garamond', Georgia, serif" font-size="56" font-weight="700">B</text>
+          <text x="85" y="54" text-anchor="middle" fill="currentColor" font-family="'Cormorant Garamond', Georgia, serif" font-size="56" font-weight="700">B</text>
+          <rect x="6" y="28" width="108" height="15" rx="2" fill="currentColor" />
+          <text x="60" y="39" text-anchor="middle" fill="#FAF6F0" font-family="Inter, sans-serif" font-size="8.2" font-weight="700" letter-spacing="2.1">BLUES BROTHERS</text>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Blues Brothers</span>
+          <span class="brand-sub" data-i18n="brand_sub">Ristorante Pizzeria Bar</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#order" data-i18n="nav_order">Quick Order</a>
+        <a href="#bar-lounge" data-i18n="nav_bar">Classic Bar</a>
+        <a href="#reviews" data-i18n="nav_reviews">Reviews</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="music-btn liquid-glass" id="musicToggle" aria-pressed="false">
+          <svg class="vec-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 18V5l12-2v13" />
+            <circle cx="6" cy="18" r="3" />
+            <circle cx="18" cy="16" r="3" />
+          </svg>
+          <span id="musicLabel" data-i18n="music_off">Classic Music</span>
+        </button>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="it">IT</button>
+        </div>
+
+        <a href="#order" class="btn btn-spice btn-sm btn-fire" data-i18n="nav_cta">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="pill-badge liquid-glass">
+          <span class="dot"></span>
+          <span class="rating-inline">
+            <svg class="star-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <strong>4.5</strong> (535 Google reviews)
+          </span>
+          <span>·</span>
+          <span data-i18n="hero_price_range">€10–20 per person</span>
+        </div>
+        <h1 data-i18n="hero_title">Pizzeria Restaurant Café Blues Brothers</h1>
+        <p class="hero-subtitle" data-i18n="hero_sub">
+          Warm wooden hospitality, wood-baked pizzas, organic ingredients, and a cozy classic bar in Roccabruna. Order directly from home and pay Cash on Delivery.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#order" class="btn btn-spice btn-lg btn-fire" data-i18n="hero_btn_order">Quick Order (Cash on Delivery)</a>
+          <a class="btn btn-whatsapp btn-lg" href="https://wa.me/393899965136" target="_blank" rel="noopener noreferrer">
+            <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.94.55 3.75 1.51 5.29L2.2 22l4.85-1.27A9.96 9.96 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.8 14.13c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3s.75-2.12 1.01-2.41c.26-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.1.98 2.02 1.28 2.31 1.43.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+            </svg>
+            <span data-i18n="hero_btn_wa">WhatsApp</span>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span class="meta-item">
+            <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 1 1 13 0c0 5.2-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>
+            <span>Strada Pietro Acchiardi, 12 · 12020 Roccabruna (CN)</span>
+          </span>
+          <span class="meta-item">
+            <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+            <span data-i18n="hero_hours">Tue–Sun · 11:00–14:00 &amp; 18:00–21:00 (Mon Closed)</span>
+          </span>
+          <span class="meta-item">
+            <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M9.5 16V8h3.3a2.7 2.7 0 0 1 0 5.4H9.5"/></svg>
+            <span data-i18n="hero_parking">Free Parking</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Dynamic Apple Liquid Glass Wooden Showcase -->
+      <div class="hero-glass-stage">
+        <div class="glass-hero-card liquid-glass tilt-card" data-tilt>
+          <img src="assets/dining-rustic.jpg" alt="Pizzeria Ristorante Blues Brothers wooden dining hall" class="hero-main-img" />
+          <div class="glass-floating-thumbs">
+            <img src="assets/bar-wood.jpg" alt="Wooden bar counter" />
+            <img src="assets/bar-cozy.jpg" alt="Cozy bar seating" />
+            <img src="assets/flowers-table.jpg" alt="Table setting" />
+          </div>
+          <div class="glass-card-footer">
+            <span data-i18n="hero_card_note">Roccabruna · Authentic Wooden Chalet Dining</span>
+            <a href="https://maps.app.goo.gl/gB5zPKCYYDL54jvz6" target="_blank" rel="noopener noreferrer" class="map-link" data-i18n="hero_card_map">Google Maps →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Food Order & WhatsApp POS Invoice (Directly After Landing Hero) -->
+  <section class="section" id="order">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="order_eyebrow">Cash on Delivery · Direct POS Invoice</span>
+        <h2 data-i18n="order_title">Pizzeria Ristorante Blues Brothers — Quick Order</h2>
+      </div>
+
+      <div class="order-layout">
+        <div class="menu-column">
+          <div class="order-search-bar">
+            <input type="search" id="menuSearch" placeholder="Search pizza, burger, pollo, spicy..." aria-label="Search menu" />
+          </div>
+
+          <div class="cat-tabs" role="tablist">
+            <button type="button" class="cat-tab active" data-cat="all" data-i18n="cat_all">All</button>
+            <button type="button" class="cat-tab" data-cat="pizze">Pizze</button>
+            <button type="button" class="cat-tab" data-cat="hamburger">Hamburger</button>
+            <button type="button" class="cat-tab" data-cat="paste">Paste</button>
+            <button type="button" class="cat-tab" data-cat="carne">Carne</button>
+            <button type="button" class="cat-tab" data-cat="antipasti">Antipasti</button>
+            <button type="button" class="cat-tab" data-cat="insalate">Insalate &amp; Poke</button>
+            <button type="button" class="cat-tab" data-cat="dolci">Dolci &amp; Bar</button>
+          </div>
+
+          <div class="menu-items-grid" id="menuGrid"></div>
+        </div>
+
+        <!-- Real White Thermal POS Receipt / Invoice Panel -->
+        <aside class="invoice-card pos-paper" id="invoicePanel">
+          <div class="pos-paper-top">
+            <span class="inv-label" data-i18n="inv_label">POS INVOICE</span>
+            <span class="cod-badge" data-i18n="inv_cod">Cash on Delivery</span>
+          </div>
+          <div class="pos-id-row">
+            <h3 id="invoiceNumber">#BB-4012</h3>
+            <span id="invoiceDate" class="pos-date"></span>
+          </div>
+
+          <!-- Animated Uploaded Vespa Rider Revealing BB Logo, Name & Address -->
+          <div class="pos-rider-strip" aria-hidden="true">
+            <div class="pos-reveal-brand">
+              <svg class="bb-logo xs" viewBox="0 0 120 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="60" y1="3" x2="60" y2="69" stroke="currentColor" stroke-width="1.6" />
+                <text x="35" y="54" text-anchor="middle" fill="currentColor" font-family="'Cormorant Garamond', Georgia, serif" font-size="56" font-weight="700">B</text>
+                <text x="85" y="54" text-anchor="middle" fill="currentColor" font-family="'Cormorant Garamond', Georgia, serif" font-size="56" font-weight="700">B</text>
+                <rect x="6" y="28" width="108" height="15" rx="2" fill="currentColor" />
+                <text x="60" y="39" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="8.2" font-weight="700" letter-spacing="2.1">BLUES BROTHERS</text>
+              </svg>
+              <div class="pos-reveal-text">
+                <strong>Pizzeria Ristorante Blues Brothers</strong>
+                <span>Strada Pietro Acchiardi, 12 · Roccabruna (CN)</span>
+              </div>
+            </div>
+
+            <div class="pos-road-line"></div>
+            <img src="assets/vespa-rider.png" class="rider-img-mover" id="posRider" alt="" />
+          </div>
+
+          <div class="invoice-items" id="invoiceItems">
+            <p class="empty-msg" data-i18n="inv_empty">Select any item to build your POS invoice.</p>
+          </div>
+
+          <div class="invoice-totals" aria-live="polite">
+            <div class="total-row">
+              <span data-i18n="inv_sub">Subtotal</span>
+              <strong id="subTotal">€0.00</strong>
+            </div>
+            <div class="total-row">
+              <span data-i18n="inv_del">Home Delivery</span>
+              <strong id="delFee">€2.50</strong>
+            </div>
+            <div class="total-row grand">
+              <span data-i18n="inv_total">Total (Cash on Delivery)</span>
+              <strong id="grandTotal">€0.00</strong>
+            </div>
+          </div>
+
+          <form id="orderForm" class="order-form">
+            <label>
+              <span data-i18n="form_mode">Order Type</span>
+              <select id="orderMode">
+                <option value="delivery" data-i18n="mode_del">Home / Camping Delivery (+€2.50)</option>
+                <option value="pickup" data-i18n="mode_pick">Take Away Pickup (Free)</option>
+              </select>
+            </label>
+            <div class="form-row">
+              <label>
+                <span data-i18n="form_name">Name</span>
+                <input type="text" id="custName" required placeholder="Marco" />
+              </label>
+              <label>
+                <span data-i18n="form_phone">Phone</span>
+                <input type="tel" id="custPhone" required placeholder="+39 ..." />
+              </label>
+            </div>
+            <label>
+              <span data-i18n="form_addr">Location / Address</span>
+              <input type="text" id="custAddr" required placeholder="Strada Pietro Acchiardi / Camping" />
+            </label>
+            <label>
+              <span data-i18n="form_notes">Notes (Optional)</span>
+              <input type="text" id="custNotes" placeholder="Extra spicy, no onions..." />
+            </label>
+
+            <button type="submit" class="btn btn-whatsapp btn-lg btn-block">
+              <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.94.55 3.75 1.51 5.29L2.2 22l4.85-1.27A9.96 9.96 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.8 14.13c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3s.75-2.12 1.01-2.41c.26-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.1.98 2.02 1.28 2.31 1.43.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+              </svg>
+              <span data-i18n="form_submit">Send order</span>
+            </button>
+          </form>
+
+          <!-- Live White POS Order Image Preview -->
+          <div class="pos-image-preview" id="posPreviewWrap" hidden>
+            <span class="pos-preview-label" data-i18n="pos_img_lbl">Order Image Ready</span>
+            <img id="posPreviewImg" alt="White POS Order Receipt Image" />
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Classic Bar & Cozy Music Lounge -->
+  <section class="section" id="bar-lounge">
+    <div class="container">
+      <div class="bar-card liquid-glass">
+        <div class="bar-img-wrap">
+          <img src="assets/bar-wood.jpg" alt="Blues Brothers classic wooden bar" loading="lazy" />
+        </div>
+        <div class="bar-copy">
+          <span class="eyebrow" data-i18n="bar_eyebrow">Premium · Classic · Cozy</span>
+          <h2 data-i18n="bar_title">The Wooden Bar &amp; Classic Music Lounge</h2>
+          <p data-i18n="bar_desc">
+            Unwind at our handcrafted timber bar with Italian espresso, local craft beers, and evening aperitivi in a warm, classic atmosphere.
+          </p>
+          <div class="bar-actions">
+            <button type="button" class="btn btn-spice" id="barMusicBtn">
+              <svg class="vec-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="6 4 20 12 6 20 6 4" />
+              </svg>
+              <span id="barMusicText" data-i18n="bar_play">Play Classic Blues Lounge</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 30 Moving Customer Reviews in 3 Rounded Minimal Lines -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="rev_eyebrow">4.5 (535 Google reviews) · €10–20 per person</span>
+        <h2 data-i18n="rev_title">Guest Reviews</h2>
+      </div>
+    </div>
+
+    <div class="reviews-marquee-wrap">
+      <div class="review-row row-1" id="revRow1"></div>
+      <div class="review-row row-2" id="revRow2"></div>
+      <div class="review-row row-3" id="revRow3"></div>
+    </div>
+  </section>
+
+  <!-- Location Image & Google Maps Link -->
+  <section class="section" id="location-views">
+    <div class="container">
+      <div class="map-stage liquid-glass">
+        <div class="map-pane active">
+          <img
+            src="assets/streetview-blues-brothers.jpg"
+            alt="Pizzeria Restaurant Café Blues Brothers in Roccabruna"
+          />
+          <div class="map-pane-overlay">
+            <a href="https://maps.app.goo.gl/gB5zPKCYYDL54jvz6" target="_blank" rel="noopener noreferrer" class="btn btn-spice btn-sm" data-i18n="map_open_3d">Open in Google Maps →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer liquid-glass">
+    <div class="container footer-grid">
+      <div class="footer-brand-block">
+        <svg class="bb-logo sm" viewBox="0 0 120 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <line x1="60" y1="3" x2="60" y2="69" stroke="currentColor" stroke-width="1.4" />
+          <text x="35" y="54" text-anchor="middle" fill="currentColor" font-family="'Cormorant Garamond', Georgia, serif" font-size="56" font-weight="700">B</text>
+          <text x="85" y="54" text-anchor="middle" fill="currentColor" font-family="'Cormorant Garamond', Georgia, serif" font-size="56" font-weight="700">B</text>
+          <rect x="6" y="28" width="108" height="15" rx="2" fill="currentColor" />
+          <text x="60" y="39" text-anchor="middle" fill="#FAF6F0" font-family="Inter, sans-serif" font-size="8.2" font-weight="700" letter-spacing="2.1">BLUES BROTHERS</text>
+        </svg>
+        <div>
+          <strong>Pizzeria Restaurant Café Blues Brothers</strong>
+          <p>Strada Pietro Acchiardi, 12 · 12020 Roccabruna (CN) · Tettorosso</p>
+          <p data-i18n="footer_info">WhatsApp: +39 389 9965136 · Cash on Delivery</p>
+        </div>
+      </div>
+      <a class="btn btn-whatsapp" href="https://wa.me/393899965136" target="_blank" rel="noopener noreferrer">
+        <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.94.55 3.75 1.51 5.29L2.2 22l4.85-1.27A9.96 9.96 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.8 14.13c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3s.75-2.12 1.01-2.41c.26-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.1.98 2.02 1.28 2.31 1.43.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Cart Bar -->
+  <a href="#invoicePanel" class="mobile-cart-bar" id="mobileCartBar" hidden>
+    <span id="mobileCartSummary">0 items · €0.00</span>
+    <span class="mobile-cart-cta" data-i18n="mob_view_pos">View POS &amp; Send →</span>
+  </a>
+
+  <!-- BB Chat & Mini-Game Bot -->
+  <button type="button" class="bb-bot-launcher liquid-glass" id="bbBotBtn" aria-label="Open BB Assistant">
+    <span class="bb-bot-badge">BB</span>
+    <span class="bb-bot-lbl" data-i18n="bot_btn">Ask BB</span>
+  </button>
+
+  <section class="bb-bot-panel liquid-glass" id="bbBotPanel" hidden aria-label="BB Assistant">
+    <div class="bb-bot-head">
+      <div class="bb-bot-title">
+        <span class="bb-bot-badge sm">BB</span>
+        <div>
+          <strong>BB · Blues Brothers Bot</strong>
+          <span data-i18n="bot_sub">Info · Location · Pricing · Game</span>
+        </div>
+      </div>
+      <button type="button" class="bb-bot-close" id="bbBotClose" aria-label="Close">×</button>
+    </div>
+
+    <div class="bb-bot-messages" id="bbMessages"></div>
+
+    <div class="bb-bot-chips" id="bbChips">
+      <button type="button" class="bb-chip" data-q="pricing" data-i18n="chip_price">Pricing</button>
+      <button type="button" class="bb-chip" data-q="location" data-i18n="chip_loc">Location &amp; Hours</button>
+      <button type="button" class="bb-chip" data-q="order" data-i18n="chip_order">How to Order</button>
+      <button type="button" class="bb-chip accent" data-q="game" data-i18n="chip_game">Play BB Game</button>
+    </div>
+
+    <form class="bb-bot-input-row" id="bbForm">
+      <input type="text" id="bbInput" placeholder="Ask BB about menu, map, or type play..." autocomplete="off" />
+      <button type="submit" class="btn btn-spice btn-sm" data-i18n="bot_send">Send</button>
+    </form>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Blues Brothers Website Strategy & Functionality Report — Manon Khan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    @page { size: A4 landscape; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f3ece4;
+      color: #2d1b10;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .slide {
+      width: 297mm;
+      height: 210mm;
+      padding: 16mm 18mm;
+      position: relative;
+      page-break-after: always;
+      background: #f3ece4;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+    .slide:last-child { page-break-after: auto; }
+    .slide-bg-art {
+      position: absolute;
+      right: -20px;
+      bottom: -20px;
+      width: 260px;
+      opacity: 0.14;
+      color: #6b3e26;
+      pointer-events: none;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(45, 27, 16, 0.14);
+      padding-bottom: 8px;
+    }
+    .eyebrow {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #b43e1c;
+    }
+    .slide-num {
+      font-size: 11px;
+      font-weight: 700;
+      color: #65574c;
+    }
+    h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; color: #2d1b10; }
+    .cover-title { font-size: 44px; line-height: 1.08; margin: 12px 0; }
+    .slide-title { font-size: 32px; line-height: 1.12; margin: 8px 0 14px; }
+    .lead { font-size: 15px; color: #5c4e43; max-width: 720px; line-height: 1.55; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .card {
+      background: rgba(255, 250, 244, 0.85);
+      border: 1px solid rgba(45, 27, 16, 0.12);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .card h3 { font-size: 20px; margin-bottom: 6px; color: #b43e1c; }
+    .card p, .card li { font-size: 12.5px; color: #4a3d33; line-height: 1.5; }
+    .card ul { padding-left: 16px; display: flex; flex-direction: column; gap: 5px; }
+    .stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 10px; }
+    .stat-box {
+      background: #2d1b10;
+      color: #faf6f0;
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .stat-box strong { font-family: 'Cormorant Garamond', serif; font-size: 28px; display: block; color: #fde047; }
+    .stat-box span { font-size: 11px; opacity: 0.85; }
+    .footer-bar {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10.5px;
+      color: #65574c;
+      border-top: 1px solid rgba(45, 27, 16, 0.12);
+      padding-top: 8px;
+    }
+    .bb-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: #2d1b10;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SLIDE 1: COVER -->
+  <section class="slide">
+    <div class="top-bar">
+      <span class="eyebrow">Digital Growth &amp; Website Functionality Report</span>
+      <span class="slide-num">01 / 06</span>
+    </div>
+    <div>
+      <div class="bb-badge">
+        <strong style="font-family:'Cormorant Garamond',serif;font-size:24px;">B | B</strong>
+        <span style="font-size:12px;letter-spacing:0.14em;font-weight:700;">BLUES BROTHERS · ROCCABRUNA (CN)</span>
+      </div>
+      <h1 class="cover-title">Life is Easy with Blues Brothers</h1>
+      <p class="lead">
+        How a modern, warm wooden-themed digital presence &amp; single-click WhatsApp POS ordering system elevates online reputation, Google SEO, AI Search visibility, and tourist hospitality for <strong>Pizzeria Restaurant Café Blues Brothers</strong>.
+      </p>
+      <div class="stat-row">
+        <div class="stat-box"><strong>4.5 ★</strong><span>535 Google Reviews Highlighted</span></div>
+        <div class="stat-box"><strong>28 Items</strong><span>Full Menu Across 7 Categories</span></div>
+        <div class="stat-box"><strong>1-Click</strong><span>Hassle-Free POS Order &amp; Image</span></div>
+        <div class="stat-box"><strong>0% Fee</strong><span>Direct Cash on Delivery via WhatsApp</span></div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>Prepared for: Pizzeria Restaurant Café Blues Brothers (Strada Pietro Acchiardi, 12, Roccabruna)</span>
+      <span>Designed &amp; Developed by Manon Khan · Founder, Spine Creative Studio</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 2: ONLINE REPUTATION & BRAND VALUE -->
+  <section class="slide">
+    <div class="top-bar">
+      <span class="eyebrow">02 · Online Reputation &amp; Brand Value</span>
+      <span class="slide-num">02 / 06</span>
+    </div>
+    <div>
+      <h2 class="slide-title">Elevating Traditional Warmth into a Memorable Digital Brand</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Authentic Wooden Identity</h3>
+          <p>Warm walnut &amp; oak palette paired with Apple-inspired Liquid Glass UI and hand-drawn organic gray line-art reflects your real chalet dining room and handcrafted timber bar.</p>
+        </div>
+        <div class="card">
+          <h3>Social Proof at First Glance</h3>
+          <p>Showcases your <strong>4.5 rating (535 Google reviews)</strong>, <strong>€10–20 per person</strong> transparency, and 30 dynamic guest reviews in a 3-row moving marquee—building instant trust for first-time visitors.</p>
+        </div>
+        <div class="card">
+          <h3>All-in-One Experience</h3>
+          <p>Tourists and traditional food lovers see everything in one place: Wood-Baked Pizzas, Burgers, Piedmontese Pasta, Grilled Meats, Insalatone, Poke, Desserts, and the Classic Bar &amp; Music Lounge.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>Pizzeria Restaurant Café Blues Brothers · Digital Brand Strategy</span>
+      <span>Spine Creative Studio</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 3: GOOGLE SEO & AI SEARCH -->
+  <section class="slide">
+    <div class="top-bar">
+      <span class="eyebrow">03 · Google SEO &amp; AI Search Visibility</span>
+      <span class="slide-num">03 / 06</span>
+    </div>
+    <div>
+      <h2 class="slide-title">Attracting Google &amp; AI Search Visitors Automatically</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Google Local SEO Advantages</h3>
+          <ul>
+            <li><strong>Exact NAP Consistency:</strong> Displays verified name, address (<em>Strada Pietro Acchiardi, 12, 12020 Roccabruna CN</em>), hours, and direct Google Maps link.</li>
+            <li><strong>Bilingual (EN + IT) Indexing:</strong> Captures both Italian locals and international tourists searching in English.</li>
+            <li><strong>Fast Static Architecture:</strong> Instant load speed boosts mobile ranking for <em>"pizza near me"</em> and <em>"Roccabruna restaurant"</em>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>AI Search &amp; Answer Engine Readiness</h3>
+          <ul>
+            <li><strong>Structured Menu &amp; Pricing:</strong> AI assistants (ChatGPT, Gemini, Perplexity) can read clear dish names, ingredients, and € prices directly.</li>
+            <li><strong>Clear Audience Signals:</strong> Explicitly answers queries for families, campers, gym-goers, and traditional food lovers.</li>
+            <li><strong>Direct Action Path:</strong> Converts AI-referred visitors directly into WhatsApp Cash-on-Delivery orders.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>Google SEO &amp; AI Search Optimization</span>
+      <span>Spine Creative Studio</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 4: NEARBY POTENTIAL & TOURIST CONNECTION -->
+  <section class="slide">
+    <div class="top-bar">
+      <span class="eyebrow">04 · Nearby Potential &amp; Tourist Connection</span>
+      <span class="slide-num">04 / 06</span>
+    </div>
+    <div>
+      <h2 class="slide-title">Connecting Strada Pietro Acchiardi, 12 to Surrounding Hubs</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>High-Potential Nearby Traffic</h3>
+          <ul>
+            <li><strong>Valle Maira Tourists &amp; Campers:</strong> Visitors heading to or from Valle Maira camping grounds and mountain trails need easy English/Italian ordering.</li>
+            <li><strong>Piscina Comunale &amp; Local Gym:</strong> Active visitors looking for high-protein grilled meats, fresh Insalatone, and custom Poke bowls.</li>
+            <li><strong>Dronero &amp; Parco dei Ciciu del Villar:</strong> Day-trippers just 3–5 minutes away searching for authentic, affordable €10–20 dining.</li>
+            <li><strong>Local Schools &amp; Families:</strong> Quick, safe, friendly hamburgers, wood-baked pizza, and desserts.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Real Place, Real Trust</h3>
+          <p style="margin-bottom:10px;">
+            Featuring real interior wooden bar photography, real dining room tables, and your Street View photo with a 1-click Google Maps button removes hesitation for travelers driving through Roccabruna.
+          </p>
+          <p>
+            The <strong>Classic Bar &amp; Music Lounge</strong> option invites guests not only for dinner, but also for espresso, aperitivi, and relaxed evenings.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>Local Hospitality &amp; Tourist Reach · Roccabruna (CN)</span>
+      <span>Spine Creative Studio</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 5: WEBSITE FUNCTIONALITY & 1-CLICK POS ORDERING -->
+  <section class="slide">
+    <div class="top-bar">
+      <span class="eyebrow">05 · Website Functionality &amp; Order Flow</span>
+      <span class="slide-num">05 / 06</span>
+    </div>
+    <div>
+      <h2 class="slide-title">Hassle-Free Single-Click Ordering &amp; WhatsApp POS Receipt</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>1. Browse &amp; Tap (+)</h3>
+          <p>Clean category tabs (<strong>Pizze, Hamburger, Paste, Carne, Antipasti, Insalate &amp; Poke, Dolci &amp; Bar</strong>) with round HD dish photos and transparent € pricing.</p>
+        </div>
+        <div class="card">
+          <h3>2. Live White POS Receipt</h3>
+          <p>As items are added, a real white thermal POS receipt updates automatically with animated delivery scooter branding, subtotal, delivery (+€2.50 or Free Pickup), and Cash on Delivery total.</p>
+        </div>
+        <div class="card">
+          <h3>3. Click "Send order"</h3>
+          <p>Generates a crisp downloadable <strong>White POS Order Image (.png)</strong> and opens the owner's WhatsApp (<strong>+39 389 9965136</strong>) with the complete formatted receipt—zero app fees.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>Direct-to-Owner WhatsApp POS System · Zero Commissions</span>
+      <span>Spine Creative Studio</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 6: ABOUT THE CREATOR -->
+  <section class="slide">
+    <div class="top-bar">
+      <span class="eyebrow">06 · Website Creator &amp; Studio Profile</span>
+      <span class="slide-num">06 / 06</span>
+    </div>
+    <div>
+      <h2 class="slide-title">Designed &amp; Developed by Manon Khan</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Manon Khan</h3>
+          <ul>
+            <li><strong>Role:</strong> Creative Head &amp; Founder of <strong>Spine Creative Studio</strong></li>
+            <li><strong>Background:</strong> Bangladesh Cartoonist &amp; Multimedia Expert</li>
+            <li><strong>Education:</strong> Daffodil International University</li>
+            <li><strong>Craft Focus:</strong> Hand-drawn organic illustrations, interactive UI/UX, and practical business tools built for real hospitality owners.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Ready to Go Live for Blues Brothers</h3>
+          <p style="margin-bottom:10px;">
+            Everything is built as a lightweight, ultra-fast single-page web application—ready to host on your custom domain and link directly from your Google Business Profile, Facebook page, and printed flyers.
+          </p>
+          <p><strong>Life is Easy with Blues Brothers.</strong></p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>Manon Khan · Spine Creative Studio · Daffodil International University</span>
+      <span>Bangladesh → Roccabruna, Italy</span>
+    </div>
+  </section>
+
+</body>
+</html>
